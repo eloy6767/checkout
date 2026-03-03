@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Eloy Tan">
+    <title>Checkout/billing</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+    <div class="feedback-form">
+        <h1 class="title">Checkout</h1>   
+        <hr>
+        <p>To confirm your order, please fill in the form below and click Submit button.</p>
+
+        <br>
+
+        <div style="background-color: #4d282a;">
+            <fieldset>
+                <legend>**Your Order**</legend>
+                <form method="post" action="eloy_tan@yahoo.com.sg" enctype="text/plain">
+                    
+                <div class="grid">
+                  <div class="field">
+                    <label for="fullName">Fullname *</label>
+                    <input id="fullName" name="fullName" type="text" placeholder="John Doe" required />
+                  </div>
+
+                  <div class="field">
+                    <label for="companyName">Company Name</label>
+                    <input id="companyName" name="companyName" type="text" placeholder="Company Name" />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="billingAddress">Billing Address *</label>
+                  <input id="billingAddress" name="billingAddress" type="text" placeholder="Billing Address" required />
+                </div>
+
+                <div class="field">
+                  <label for="siteAddress">Company/Site Address</label>
+                  <input id="siteAddress" name="siteAddress" type="text" placeholder="Company/Site Address" />
+                </div>
+
+                <div class="grid">
+                  <div class="field">
+                    <label for="phone">Phone Number *</label>
+                    <input id="phone" name="phone" type="tel" placeholder="+65 1234 5678" required />
+                </div>
+
+                <div class="field">
+                  <label for="email">Email Address *</label>
+                  <input id="email" name="email" type="email" placeholder="Email address" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="serviceType">Type of Products/Services *</label>
+                <select id="serviceType" name="serviceType" required>
+                  <option value="" selected disabled>Please Select</option>
+                  <option>Metal Scrap Recycling</option>
+                  <option>Waste Disposal</option>
+                </select>
+              </div>
+
+              <input class="btn" type="submit" value="Submit Feedback">
+              <input class="btn" type="reset" value="Reset Form">
+            </form>
+          </fieldset> 
+  </div>
+            
+</body>
